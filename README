@@ -1,0 +1,32 @@
+# Restaurant Management System (DevOps)
+
+## Mô tả
+Ứng dụng quản lý nhà hàng gồm:
+- Backend: Node.js (Express)
+- Database: MySQL (XAMPP)
+- Frontend: HTML, CSS, JS
+
+## Chức năng
+- Đăng nhập admin
+- Quản lý menu (CRUD)
+
+## Công nghệ
+- Node.js
+- Express
+- MySQL
+- dotenv
+
+## Cách chạy
+
+### Backend
+cd backend
+node src/index.js
+
+### Frontend
+Mở file frontend/index.html
+
+## API
+GET /api/menu
+POST /api/menu
+PUT /api/menu/:id
+DELETE /api/menu/:id
